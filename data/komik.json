@@ -1,0 +1,17 @@
+{
+  "keterangan": "Daftar komik ini dibaca oleh aplikasi Komik Zu dari repository publik Zuwem-mela milik Zu. Ubah file ini di GitHub, lalu buka lagi aplikasinya dan daftar komik akan ikut berubah.",
+  "komik": [
+    {
+      "chapter": "",
+      "judul": "Contoh: MangaDex",
+      "keterangan": "Contoh entri dari repository. Ganti dengan komik favoritmu.",
+      "url": "https://mangadex.org"
+    },
+    {
+      "judul": "Contoh: Repository Zuwem-mela",
+      "chapter": "",
+      "url": "https://github.com/zulmianggara739-stack/Zuwem-mela",
+      "keterangan": "Contoh kedua, membuktikan data ini datang dari repository publik kamu."
+    }
+  ]
+}
